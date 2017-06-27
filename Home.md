@@ -5,7 +5,7 @@ Welcome to the Shroomy wiki!
 
 ![gd](https://github.com/grafkendo/Shroomy/blob/master/screenshots/screen%203M.jpg?raw=true)
 
- The game and player have several states that drive the game logic along with user input.
+ >The game and player have several states that drive the game logic along with user input.
 
 ![mm](https://github.com/grafkendo/Shroomy/blob/master/screenshots/screen%201.jpg?raw=true)
 
